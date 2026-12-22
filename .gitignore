@@ -1,0 +1,53 @@
+# ---- Project: large or private files ----
+data/*
+checkpoints/*
+outputs/*
+runs/
+wandb/
+lightning_logs/
+
+# Model weights and arrays
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+
+# ---- Notebooks ----
+.ipynb_checkpoints/
+
+# ---- Secrets and local settings ----
+.env
+*.key
+secrets.*
+
+# ---- Editors and operating systems ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Keep empty folders and examples tracked ----
+!data/.gitkeep
+!checkpoints/.gitkeep
+!outputs/.gitkeep
